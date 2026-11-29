@@ -1,0 +1,21 @@
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+# Local settings and secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+.vscode/
+*.pem
+*.key
+# Local personal and administrative documents
+/report/
+/literature/
+~$*
+.DS_Store
+Thumbs.db
