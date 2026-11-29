@@ -1,0 +1,1242 @@
+{
+  "inputs": {
+    "location": {
+      "latitude": 36.8969,
+      "longitude": 30.7133,
+      "elevation": 55.0
+    },
+    "meteo_data": {
+      "radiation_db": "PVGIS-SARAH3",
+      "meteo_db": "ERA5",
+      "year_min": 2005,
+      "year_max": 2023,
+      "use_horizon": false,
+      "horizon_db": null
+    },
+    "plane": {
+      "fixed_horizontal": {
+        "slope": {
+          "value": 0,
+          "optimal": "-"
+        },
+        "azimuth": {
+          "value": "-",
+          "optimal": "-"
+        }
+      }
+    }
+  },
+  "outputs": {
+    "monthly": [
+      {
+        "year": 2005,
+        "month": 1,
+        "H(h)_m": 62.17
+      },
+      {
+        "year": 2005,
+        "month": 2,
+        "H(h)_m": 89.91
+      },
+      {
+        "year": 2005,
+        "month": 3,
+        "H(h)_m": 136.8
+      },
+      {
+        "year": 2005,
+        "month": 4,
+        "H(h)_m": 178.33
+      },
+      {
+        "year": 2005,
+        "month": 5,
+        "H(h)_m": 221.1
+      },
+      {
+        "year": 2005,
+        "month": 6,
+        "H(h)_m": 237.92
+      },
+      {
+        "year": 2005,
+        "month": 7,
+        "H(h)_m": 239.75
+      },
+      {
+        "year": 2005,
+        "month": 8,
+        "H(h)_m": 225.4
+      },
+      {
+        "year": 2005,
+        "month": 9,
+        "H(h)_m": 177.07
+      },
+      {
+        "year": 2005,
+        "month": 10,
+        "H(h)_m": 133.42
+      },
+      {
+        "year": 2005,
+        "month": 11,
+        "H(h)_m": 86.59
+      },
+      {
+        "year": 2005,
+        "month": 12,
+        "H(h)_m": 73.37
+      },
+      {
+        "year": 2006,
+        "month": 1,
+        "H(h)_m": 77.08
+      },
+      {
+        "year": 2006,
+        "month": 2,
+        "H(h)_m": 85.81
+      },
+      {
+        "year": 2006,
+        "month": 3,
+        "H(h)_m": 141.26
+      },
+      {
+        "year": 2006,
+        "month": 4,
+        "H(h)_m": 167.96
+      },
+      {
+        "year": 2006,
+        "month": 5,
+        "H(h)_m": 227.48
+      },
+      {
+        "year": 2006,
+        "month": 6,
+        "H(h)_m": 241.41
+      },
+      {
+        "year": 2006,
+        "month": 7,
+        "H(h)_m": 244.18
+      },
+      {
+        "year": 2006,
+        "month": 8,
+        "H(h)_m": 221.67
+      },
+      {
+        "year": 2006,
+        "month": 9,
+        "H(h)_m": 168.89
+      },
+      {
+        "year": 2006,
+        "month": 10,
+        "H(h)_m": 121.93
+      },
+      {
+        "year": 2006,
+        "month": 11,
+        "H(h)_m": 90.05
+      },
+      {
+        "year": 2006,
+        "month": 12,
+        "H(h)_m": 81.42
+      },
+      {
+        "year": 2007,
+        "month": 1,
+        "H(h)_m": 85.13
+      },
+      {
+        "year": 2007,
+        "month": 2,
+        "H(h)_m": 95.1
+      },
+      {
+        "year": 2007,
+        "month": 3,
+        "H(h)_m": 154.97
+      },
+      {
+        "year": 2007,
+        "month": 4,
+        "H(h)_m": 186.19
+      },
+      {
+        "year": 2007,
+        "month": 5,
+        "H(h)_m": 211.36
+      },
+      {
+        "year": 2007,
+        "month": 6,
+        "H(h)_m": 235.45
+      },
+      {
+        "year": 2007,
+        "month": 7,
+        "H(h)_m": 247.97
+      },
+      {
+        "year": 2007,
+        "month": 8,
+        "H(h)_m": 223.95
+      },
+      {
+        "year": 2007,
+        "month": 9,
+        "H(h)_m": 187.34
+      },
+      {
+        "year": 2007,
+        "month": 10,
+        "H(h)_m": 128.28
+      },
+      {
+        "year": 2007,
+        "month": 11,
+        "H(h)_m": 82.07
+      },
+      {
+        "year": 2007,
+        "month": 12,
+        "H(h)_m": 77.58
+      },
+      {
+        "year": 2008,
+        "month": 1,
+        "H(h)_m": 87.54
+      },
+      {
+        "year": 2008,
+        "month": 2,
+        "H(h)_m": 105.57
+      },
+      {
+        "year": 2008,
+        "month": 3,
+        "H(h)_m": 141.19
+      },
+      {
+        "year": 2008,
+        "month": 4,
+        "H(h)_m": 180.88
+      },
+      {
+        "year": 2008,
+        "month": 5,
+        "H(h)_m": 205.41
+      },
+      {
+        "year": 2008,
+        "month": 6,
+        "H(h)_m": 245.07
+      },
+      {
+        "year": 2008,
+        "month": 7,
+        "H(h)_m": 253.13
+      },
+      {
+        "year": 2008,
+        "month": 8,
+        "H(h)_m": 214.99
+      },
+      {
+        "year": 2008,
+        "month": 9,
+        "H(h)_m": 171.24
+      },
+      {
+        "year": 2008,
+        "month": 10,
+        "H(h)_m": 136.49
+      },
+      {
+        "year": 2008,
+        "month": 11,
+        "H(h)_m": 89.77
+      },
+      {
+        "year": 2008,
+        "month": 12,
+        "H(h)_m": 78.38
+      },
+      {
+        "year": 2009,
+        "month": 1,
+        "H(h)_m": 62.16
+      },
+      {
+        "year": 2009,
+        "month": 2,
+        "H(h)_m": 83.75
+      },
+      {
+        "year": 2009,
+        "month": 3,
+        "H(h)_m": 147.54
+      },
+      {
+        "year": 2009,
+        "month": 4,
+        "H(h)_m": 170.69
+      },
+      {
+        "year": 2009,
+        "month": 5,
+        "H(h)_m": 221.64
+      },
+      {
+        "year": 2009,
+        "month": 6,
+        "H(h)_m": 240.88
+      },
+      {
+        "year": 2009,
+        "month": 7,
+        "H(h)_m": 239.3
+      },
+      {
+        "year": 2009,
+        "month": 8,
+        "H(h)_m": 211.29
+      },
+      {
+        "year": 2009,
+        "month": 9,
+        "H(h)_m": 166.19
+      },
+      {
+        "year": 2009,
+        "month": 10,
+        "H(h)_m": 128.34
+      },
+      {
+        "year": 2009,
+        "month": 11,
+        "H(h)_m": 96.23
+      },
+      {
+        "year": 2009,
+        "month": 12,
+        "H(h)_m": 59.94
+      },
+      {
+        "year": 2010,
+        "month": 1,
+        "H(h)_m": 63.02
+      },
+      {
+        "year": 2010,
+        "month": 2,
+        "H(h)_m": 85.82
+      },
+      {
+        "year": 2010,
+        "month": 3,
+        "H(h)_m": 154.89
+      },
+      {
+        "year": 2010,
+        "month": 4,
+        "H(h)_m": 187.04
+      },
+      {
+        "year": 2010,
+        "month": 5,
+        "H(h)_m": 214.94
+      },
+      {
+        "year": 2010,
+        "month": 6,
+        "H(h)_m": 222.73
+      },
+      {
+        "year": 2010,
+        "month": 7,
+        "H(h)_m": 241.84
+      },
+      {
+        "year": 2010,
+        "month": 8,
+        "H(h)_m": 220.38
+      },
+      {
+        "year": 2010,
+        "month": 9,
+        "H(h)_m": 177.91
+      },
+      {
+        "year": 2010,
+        "month": 10,
+        "H(h)_m": 113.89
+      },
+      {
+        "year": 2010,
+        "month": 11,
+        "H(h)_m": 90.79
+      },
+      {
+        "year": 2010,
+        "month": 12,
+        "H(h)_m": 68.34
+      },
+      {
+        "year": 2011,
+        "month": 1,
+        "H(h)_m": 77.45
+      },
+      {
+        "year": 2011,
+        "month": 2,
+        "H(h)_m": 94.33
+      },
+      {
+        "year": 2011,
+        "month": 3,
+        "H(h)_m": 148.61
+      },
+      {
+        "year": 2011,
+        "month": 4,
+        "H(h)_m": 158.92
+      },
+      {
+        "year": 2011,
+        "month": 5,
+        "H(h)_m": 210.76
+      },
+      {
+        "year": 2011,
+        "month": 6,
+        "H(h)_m": 232.67
+      },
+      {
+        "year": 2011,
+        "month": 7,
+        "H(h)_m": 248.14
+      },
+      {
+        "year": 2011,
+        "month": 8,
+        "H(h)_m": 225.48
+      },
+      {
+        "year": 2011,
+        "month": 9,
+        "H(h)_m": 180.19
+      },
+      {
+        "year": 2011,
+        "month": 10,
+        "H(h)_m": 131.53
+      },
+      {
+        "year": 2011,
+        "month": 11,
+        "H(h)_m": 97.25
+      },
+      {
+        "year": 2011,
+        "month": 12,
+        "H(h)_m": 71.98
+      },
+      {
+        "year": 2012,
+        "month": 1,
+        "H(h)_m": 76.03
+      },
+      {
+        "year": 2012,
+        "month": 2,
+        "H(h)_m": 104.14
+      },
+      {
+        "year": 2012,
+        "month": 3,
+        "H(h)_m": 164.83
+      },
+      {
+        "year": 2012,
+        "month": 4,
+        "H(h)_m": 189.04
+      },
+      {
+        "year": 2012,
+        "month": 5,
+        "H(h)_m": 205.74
+      },
+      {
+        "year": 2012,
+        "month": 6,
+        "H(h)_m": 241.4
+      },
+      {
+        "year": 2012,
+        "month": 7,
+        "H(h)_m": 241.17
+      },
+      {
+        "year": 2012,
+        "month": 8,
+        "H(h)_m": 222.68
+      },
+      {
+        "year": 2012,
+        "month": 9,
+        "H(h)_m": 183.46
+      },
+      {
+        "year": 2012,
+        "month": 10,
+        "H(h)_m": 119.5
+      },
+      {
+        "year": 2012,
+        "month": 11,
+        "H(h)_m": 84.09
+      },
+      {
+        "year": 2012,
+        "month": 12,
+        "H(h)_m": 64.74
+      },
+      {
+        "year": 2013,
+        "month": 1,
+        "H(h)_m": 69.93
+      },
+      {
+        "year": 2013,
+        "month": 2,
+        "H(h)_m": 92.09
+      },
+      {
+        "year": 2013,
+        "month": 3,
+        "H(h)_m": 130.39
+      },
+      {
+        "year": 2013,
+        "month": 4,
+        "H(h)_m": 187.0
+      },
+      {
+        "year": 2013,
+        "month": 5,
+        "H(h)_m": 219.55
+      },
+      {
+        "year": 2013,
+        "month": 6,
+        "H(h)_m": 237.85
+      },
+      {
+        "year": 2013,
+        "month": 7,
+        "H(h)_m": 246.58
+      },
+      {
+        "year": 2013,
+        "month": 8,
+        "H(h)_m": 224.19
+      },
+      {
+        "year": 2013,
+        "month": 9,
+        "H(h)_m": 184.54
+      },
+      {
+        "year": 2013,
+        "month": 10,
+        "H(h)_m": 141.59
+      },
+      {
+        "year": 2013,
+        "month": 11,
+        "H(h)_m": 87.71
+      },
+      {
+        "year": 2013,
+        "month": 12,
+        "H(h)_m": 77.81
+      },
+      {
+        "year": 2014,
+        "month": 1,
+        "H(h)_m": 73.84
+      },
+      {
+        "year": 2014,
+        "month": 2,
+        "H(h)_m": 101.59
+      },
+      {
+        "year": 2014,
+        "month": 3,
+        "H(h)_m": 142.25
+      },
+      {
+        "year": 2014,
+        "month": 4,
+        "H(h)_m": 186.45
+      },
+      {
+        "year": 2014,
+        "month": 5,
+        "H(h)_m": 204.75
+      },
+      {
+        "year": 2014,
+        "month": 6,
+        "H(h)_m": 234.61
+      },
+      {
+        "year": 2014,
+        "month": 7,
+        "H(h)_m": 241.68
+      },
+      {
+        "year": 2014,
+        "month": 8,
+        "H(h)_m": 220.52
+      },
+      {
+        "year": 2014,
+        "month": 9,
+        "H(h)_m": 168.02
+      },
+      {
+        "year": 2014,
+        "month": 10,
+        "H(h)_m": 129.41
+      },
+      {
+        "year": 2014,
+        "month": 11,
+        "H(h)_m": 87.71
+      },
+      {
+        "year": 2014,
+        "month": 12,
+        "H(h)_m": 62.61
+      },
+      {
+        "year": 2015,
+        "month": 1,
+        "H(h)_m": 73.26
+      },
+      {
+        "year": 2015,
+        "month": 2,
+        "H(h)_m": 81.1
+      },
+      {
+        "year": 2015,
+        "month": 3,
+        "H(h)_m": 133.65
+      },
+      {
+        "year": 2015,
+        "month": 4,
+        "H(h)_m": 184.25
+      },
+      {
+        "year": 2015,
+        "month": 5,
+        "H(h)_m": 218.14
+      },
+      {
+        "year": 2015,
+        "month": 6,
+        "H(h)_m": 228.37
+      },
+      {
+        "year": 2015,
+        "month": 7,
+        "H(h)_m": 246.29
+      },
+      {
+        "year": 2015,
+        "month": 8,
+        "H(h)_m": 220.75
+      },
+      {
+        "year": 2015,
+        "month": 9,
+        "H(h)_m": 172.18
+      },
+      {
+        "year": 2015,
+        "month": 10,
+        "H(h)_m": 126.12
+      },
+      {
+        "year": 2015,
+        "month": 11,
+        "H(h)_m": 96.43
+      },
+      {
+        "year": 2015,
+        "month": 12,
+        "H(h)_m": 82.86
+      },
+      {
+        "year": 2016,
+        "month": 1,
+        "H(h)_m": 75.56
+      },
+      {
+        "year": 2016,
+        "month": 2,
+        "H(h)_m": 100.53
+      },
+      {
+        "year": 2016,
+        "month": 3,
+        "H(h)_m": 154.32
+      },
+      {
+        "year": 2016,
+        "month": 4,
+        "H(h)_m": 192.03
+      },
+      {
+        "year": 2016,
+        "month": 5,
+        "H(h)_m": 204.85
+      },
+      {
+        "year": 2016,
+        "month": 6,
+        "H(h)_m": 229.49
+      },
+      {
+        "year": 2016,
+        "month": 7,
+        "H(h)_m": 243.54
+      },
+      {
+        "year": 2016,
+        "month": 8,
+        "H(h)_m": 219.75
+      },
+      {
+        "year": 2016,
+        "month": 9,
+        "H(h)_m": 170.58
+      },
+      {
+        "year": 2016,
+        "month": 10,
+        "H(h)_m": 127.91
+      },
+      {
+        "year": 2016,
+        "month": 11,
+        "H(h)_m": 93.15
+      },
+      {
+        "year": 2016,
+        "month": 12,
+        "H(h)_m": 74.89
+      },
+      {
+        "year": 2017,
+        "month": 1,
+        "H(h)_m": 79.26
+      },
+      {
+        "year": 2017,
+        "month": 2,
+        "H(h)_m": 98.98
+      },
+      {
+        "year": 2017,
+        "month": 3,
+        "H(h)_m": 143.09
+      },
+      {
+        "year": 2017,
+        "month": 4,
+        "H(h)_m": 176.81
+      },
+      {
+        "year": 2017,
+        "month": 5,
+        "H(h)_m": 206.1
+      },
+      {
+        "year": 2017,
+        "month": 6,
+        "H(h)_m": 230.7
+      },
+      {
+        "year": 2017,
+        "month": 7,
+        "H(h)_m": 245.65
+      },
+      {
+        "year": 2017,
+        "month": 8,
+        "H(h)_m": 215.45
+      },
+      {
+        "year": 2017,
+        "month": 9,
+        "H(h)_m": 175.12
+      },
+      {
+        "year": 2017,
+        "month": 10,
+        "H(h)_m": 131.86
+      },
+      {
+        "year": 2017,
+        "month": 11,
+        "H(h)_m": 89.84
+      },
+      {
+        "year": 2017,
+        "month": 12,
+        "H(h)_m": 63.27
+      },
+      {
+        "year": 2018,
+        "month": 1,
+        "H(h)_m": 80.99
+      },
+      {
+        "year": 2018,
+        "month": 2,
+        "H(h)_m": 86.06
+      },
+      {
+        "year": 2018,
+        "month": 3,
+        "H(h)_m": 139.93
+      },
+      {
+        "year": 2018,
+        "month": 4,
+        "H(h)_m": 200.12
+      },
+      {
+        "year": 2018,
+        "month": 5,
+        "H(h)_m": 214.35
+      },
+      {
+        "year": 2018,
+        "month": 6,
+        "H(h)_m": 228.08
+      },
+      {
+        "year": 2018,
+        "month": 7,
+        "H(h)_m": 244.52
+      },
+      {
+        "year": 2018,
+        "month": 8,
+        "H(h)_m": 220.11
+      },
+      {
+        "year": 2018,
+        "month": 9,
+        "H(h)_m": 177.58
+      },
+      {
+        "year": 2018,
+        "month": 10,
+        "H(h)_m": 138.26
+      },
+      {
+        "year": 2018,
+        "month": 11,
+        "H(h)_m": 86.07
+      },
+      {
+        "year": 2018,
+        "month": 12,
+        "H(h)_m": 64.42
+      },
+      {
+        "year": 2019,
+        "month": 1,
+        "H(h)_m": 59.2
+      },
+      {
+        "year": 2019,
+        "month": 2,
+        "H(h)_m": 91.41
+      },
+      {
+        "year": 2019,
+        "month": 3,
+        "H(h)_m": 148.35
+      },
+      {
+        "year": 2019,
+        "month": 4,
+        "H(h)_m": 179.32
+      },
+      {
+        "year": 2019,
+        "month": 5,
+        "H(h)_m": 215.17
+      },
+      {
+        "year": 2019,
+        "month": 6,
+        "H(h)_m": 229.81
+      },
+      {
+        "year": 2019,
+        "month": 7,
+        "H(h)_m": 243.38
+      },
+      {
+        "year": 2019,
+        "month": 8,
+        "H(h)_m": 224.05
+      },
+      {
+        "year": 2019,
+        "month": 9,
+        "H(h)_m": 175.49
+      },
+      {
+        "year": 2019,
+        "month": 10,
+        "H(h)_m": 132.93
+      },
+      {
+        "year": 2019,
+        "month": 11,
+        "H(h)_m": 83.71
+      },
+      {
+        "year": 2019,
+        "month": 12,
+        "H(h)_m": 72.37
+      },
+      {
+        "year": 2020,
+        "month": 1,
+        "H(h)_m": 84.61
+      },
+      {
+        "year": 2020,
+        "month": 2,
+        "H(h)_m": 82.51
+      },
+      {
+        "year": 2020,
+        "month": 3,
+        "H(h)_m": 147.65
+      },
+      {
+        "year": 2020,
+        "month": 4,
+        "H(h)_m": 176.84
+      },
+      {
+        "year": 2020,
+        "month": 5,
+        "H(h)_m": 223.04
+      },
+      {
+        "year": 2020,
+        "month": 6,
+        "H(h)_m": 234.99
+      },
+      {
+        "year": 2020,
+        "month": 7,
+        "H(h)_m": 247.01
+      },
+      {
+        "year": 2020,
+        "month": 8,
+        "H(h)_m": 221.68
+      },
+      {
+        "year": 2020,
+        "month": 9,
+        "H(h)_m": 180.17
+      },
+      {
+        "year": 2020,
+        "month": 10,
+        "H(h)_m": 129.25
+      },
+      {
+        "year": 2020,
+        "month": 11,
+        "H(h)_m": 98.88
+      },
+      {
+        "year": 2020,
+        "month": 12,
+        "H(h)_m": 66.71
+      },
+      {
+        "year": 2021,
+        "month": 1,
+        "H(h)_m": 69.0
+      },
+      {
+        "year": 2021,
+        "month": 2,
+        "H(h)_m": 106.78
+      },
+      {
+        "year": 2021,
+        "month": 3,
+        "H(h)_m": 144.39
+      },
+      {
+        "year": 2021,
+        "month": 4,
+        "H(h)_m": 180.81
+      },
+      {
+        "year": 2021,
+        "month": 5,
+        "H(h)_m": 232.91
+      },
+      {
+        "year": 2021,
+        "month": 6,
+        "H(h)_m": 232.59
+      },
+      {
+        "year": 2021,
+        "month": 7,
+        "H(h)_m": 243.63
+      },
+      {
+        "year": 2021,
+        "month": 8,
+        "H(h)_m": 222.81
+      },
+      {
+        "year": 2021,
+        "month": 9,
+        "H(h)_m": 175.77
+      },
+      {
+        "year": 2021,
+        "month": 10,
+        "H(h)_m": 135.57
+      },
+      {
+        "year": 2021,
+        "month": 11,
+        "H(h)_m": 92.1
+      },
+      {
+        "year": 2021,
+        "month": 12,
+        "H(h)_m": 62.37
+      },
+      {
+        "year": 2022,
+        "month": 1,
+        "H(h)_m": 76.22
+      },
+      {
+        "year": 2022,
+        "month": 2,
+        "H(h)_m": 92.46
+      },
+      {
+        "year": 2022,
+        "month": 3,
+        "H(h)_m": 145.8
+      },
+      {
+        "year": 2022,
+        "month": 4,
+        "H(h)_m": 193.0
+      },
+      {
+        "year": 2022,
+        "month": 5,
+        "H(h)_m": 230.03
+      },
+      {
+        "year": 2022,
+        "month": 6,
+        "H(h)_m": 227.38
+      },
+      {
+        "year": 2022,
+        "month": 7,
+        "H(h)_m": 248.74
+      },
+      {
+        "year": 2022,
+        "month": 8,
+        "H(h)_m": 216.85
+      },
+      {
+        "year": 2022,
+        "month": 9,
+        "H(h)_m": 179.2
+      },
+      {
+        "year": 2022,
+        "month": 10,
+        "H(h)_m": 132.54
+      },
+      {
+        "year": 2022,
+        "month": 11,
+        "H(h)_m": 95.03
+      },
+      {
+        "year": 2022,
+        "month": 12,
+        "H(h)_m": 76.1
+      },
+      {
+        "year": 2023,
+        "month": 1,
+        "H(h)_m": 82.37
+      },
+      {
+        "year": 2023,
+        "month": 2,
+        "H(h)_m": 113.52
+      },
+      {
+        "year": 2023,
+        "month": 3,
+        "H(h)_m": 140.69
+      },
+      {
+        "year": 2023,
+        "month": 4,
+        "H(h)_m": 165.67
+      },
+      {
+        "year": 2023,
+        "month": 5,
+        "H(h)_m": 193.06
+      },
+      {
+        "year": 2023,
+        "month": 6,
+        "H(h)_m": 214.29
+      },
+      {
+        "year": 2023,
+        "month": 7,
+        "H(h)_m": 247.77
+      },
+      {
+        "year": 2023,
+        "month": 8,
+        "H(h)_m": 215.94
+      },
+      {
+        "year": 2023,
+        "month": 9,
+        "H(h)_m": 173.53
+      },
+      {
+        "year": 2023,
+        "month": 10,
+        "H(h)_m": 135.79
+      },
+      {
+        "year": 2023,
+        "month": 11,
+        "H(h)_m": 81.69
+      },
+      {
+        "year": 2023,
+        "month": 12,
+        "H(h)_m": 71.28
+      }
+    ]
+  },
+  "meta": {
+    "inputs": {
+      "location": {
+        "description": "Selected location",
+        "variables": {
+          "latitude": {
+            "description": "Latitude",
+            "units": "decimal degree"
+          },
+          "longitude": {
+            "description": "Longitude",
+            "units": "decimal degree"
+          },
+          "elevation": {
+            "description": "Elevation",
+            "units": "m"
+          }
+        }
+      },
+      "meteo_data": {
+        "description": "Sources of meteorological data",
+        "variables": {
+          "radiation_db": {
+            "description": "Solar radiation database"
+          },
+          "meteo_db": {
+            "description": "Database used for meteorological variables other than solar radiation"
+          },
+          "year_min": {
+            "description": "First year of the calculations"
+          },
+          "year_max": {
+            "description": "Last year of the calculations"
+          },
+          "use_horizon": {
+            "description": "Include horizon shadows"
+          },
+          "horizon_db": {
+            "description": "Source of horizon data"
+          }
+        }
+      },
+      "plane": {
+        "description": "plane",
+        "fields": {
+          "slope": {
+            "description": "Inclination angle from the horizontal plane",
+            "units": "degree"
+          },
+          "azimuth": {
+            "description": "Orientation (azimuth) angle of the (fixed) PV system (0 = S, 90 = W, -90 = E)",
+            "units": "degree"
+          }
+        }
+      }
+    },
+    "outputs": {
+      "monthly": {
+        "type": "time series",
+        "timestamp": "monthly averages",
+        "variables": {
+          "H(h)_m": {
+            "description": "Irradiation on horizontal plane",
+            "units": "kWh/m2/mo"
+          }
+        }
+      }
+    }
+  }
+}

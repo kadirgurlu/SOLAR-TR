@@ -1,0 +1,61 @@
+﻿control,status,detail
+Yıllık kayıt sayısı,PASS,28
+Aylık kayıt sayısı,PASS,336
+Ham JSON dosya sayısı,PASS,28
+Başarısız deney sayısı,PASS,0
+Şehir sayısı,PASS,7
+Benzersiz deney kodları,PASS,
+Deney kodlarının doğruluğu,PASS,
+Tekrarlanan yıllık kayıt,PASS,
+Tekrarlanan aylık kayıt,PASS,
+Yıllık ve aylık deney kodlarının uyumu,PASS,
+Her şehir için dört deney,PASS,
+Her şehir için dört farklı senaryo,PASS,
+Senaryo kodları,PASS,
+Her deney için 12 aylık kayıt,PASS,
+Ay numaralarının doğruluğu,PASS,
+Yıllık zorunlu alanlarda eksik değer,PASS,0
+Aylık zorunlu alanlarda eksik değer,PASS,0
+Yıllık - Kurulu güç,PASS,
+Yıllık - Sistem kayıp girdisi,PASS,
+Yıllık - Panel yönü,PASS,
+Yıllık - Işınım veri tabanı,PASS,
+Yıllık - Meteorolojik veri tabanı,PASS,
+Yıllık - Başlangıç yılı,PASS,
+Yıllık - Bitiş yılı,PASS,
+Aylık - Kurulu güç,PASS,
+Aylık - Sistem kayıp girdisi,PASS,
+Aylık - Panel yönü,PASS,
+Aylık - Işınım veri tabanı,PASS,
+Aylık - Meteorolojik veri tabanı,PASS,
+Aylık - Başlangıç yılı,PASS,
+Aylık - Bitiş yılı,PASS,
+S1 panel eğimi,PASS,
+S2 panel eğimi,PASS,
+S3 panel eğimi,PASS,
+Optimum açıların geçerli aralıkta olması,PASS,
+Yıllık - E_y geçerli sayılar,PASS,
+Yıllık - E_y negatif değil,PASS,
+Yıllık - H(i)_y geçerli sayılar,PASS,
+Yıllık - H(i)_y negatif değil,PASS,
+Yıllık - SD_y geçerli sayılar,PASS,
+Yıllık - SD_y negatif değil,PASS,
+Aylık - E_d geçerli sayılar,PASS,
+Aylık - E_d negatif değil,PASS,
+Aylık - E_m geçerli sayılar,PASS,
+Aylık - E_m negatif değil,PASS,
+Aylık - H(i)_d geçerli sayılar,PASS,
+Aylık - H(i)_d negatif değil,PASS,
+Aylık - H(i)_m geçerli sayılar,PASS,
+Aylık - H(i)_m negatif değil,PASS,
+Aylık - SD_m geçerli sayılar,PASS,
+Aylık - SD_m negatif değil,PASS,
+Yıllık elektrik üretimi pozitif,PASS,
+Yıllık ışınım pozitif,PASS,
+Kapasite faktörünün fiziksel sınırları,PASS,
+Aylık ve yıllık enerji uyumu,PASS,0.010000000001127773
+Aylık ve yıllık ışınım uyumu,PASS,0.03000000000020009
+Ham JSON ve CSV tutarlılığı,PASS,Hatalı deney sayısı: 0
+Optimum açı - 15 derece karşılaştırması,PASS,
+Optimum açı - 30 derece karşılaştırması,PASS,
+Optimum açı - 45 derece karşılaştırması,PASS,

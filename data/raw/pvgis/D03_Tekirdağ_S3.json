@@ -1,0 +1,330 @@
+{
+    "inputs": {
+        "location": {
+            "latitude": 40.978,
+            "longitude": 27.511,
+            "elevation": 41.0
+        },
+        "meteo_data": {
+            "radiation_db": "PVGIS-SARAH3",
+            "meteo_db": "ERA5",
+            "year_min": 2005,
+            "year_max": 2023,
+            "use_horizon": true,
+            "horizon_db": "DEM-calculated"
+        },
+        "mounting_system": {
+            "fixed": {
+                "slope": {
+                    "value": 45,
+                    "optimal": false
+                },
+                "azimuth": {
+                    "value": 0,
+                    "optimal": false
+                },
+                "type": "free-standing"
+            }
+        },
+        "pv_module": {
+            "technology": "c-Si",
+            "peak_power": 5.0,
+            "system_loss": 14.0
+        },
+        "economic_data": {
+            "system_cost": null,
+            "interest": null,
+            "lifetime": null
+        }
+    },
+    "outputs": {
+        "monthly": {
+            "fixed": [
+                {
+                    "month": 1,
+                    "E_d": 12.15,
+                    "E_m": 376.61,
+                    "H(i)_d": 2.86,
+                    "H(i)_m": 88.59,
+                    "SD_m": 70.77
+                },
+                {
+                    "month": 2,
+                    "E_d": 14.08,
+                    "E_m": 394.24,
+                    "H(i)_d": 3.36,
+                    "H(i)_m": 94.02,
+                    "SD_m": 67.65
+                },
+                {
+                    "month": 3,
+                    "E_d": 17.3,
+                    "E_m": 536.19,
+                    "H(i)_d": 4.24,
+                    "H(i)_m": 131.32,
+                    "SD_m": 54.4
+                },
+                {
+                    "month": 4,
+                    "E_d": 21.16,
+                    "E_m": 634.9,
+                    "H(i)_d": 5.33,
+                    "H(i)_m": 159.83,
+                    "SD_m": 66.17
+                },
+                {
+                    "month": 5,
+                    "E_d": 21.85,
+                    "E_m": 677.2,
+                    "H(i)_d": 5.67,
+                    "H(i)_m": 175.73,
+                    "SD_m": 57.89
+                },
+                {
+                    "month": 6,
+                    "E_d": 22.51,
+                    "E_m": 675.35,
+                    "H(i)_d": 5.97,
+                    "H(i)_m": 179.2,
+                    "SD_m": 43.79
+                },
+                {
+                    "month": 7,
+                    "E_d": 24.38,
+                    "E_m": 755.68,
+                    "H(i)_d": 6.51,
+                    "H(i)_m": 201.91,
+                    "SD_m": 34.68
+                },
+                {
+                    "month": 8,
+                    "E_d": 24.57,
+                    "E_m": 761.52,
+                    "H(i)_d": 6.51,
+                    "H(i)_m": 201.84,
+                    "SD_m": 27.97
+                },
+                {
+                    "month": 9,
+                    "E_d": 21.39,
+                    "E_m": 641.83,
+                    "H(i)_d": 5.55,
+                    "H(i)_m": 166.59,
+                    "SD_m": 48.41
+                },
+                {
+                    "month": 10,
+                    "E_d": 16.85,
+                    "E_m": 522.47,
+                    "H(i)_d": 4.24,
+                    "H(i)_m": 131.42,
+                    "SD_m": 77.49
+                },
+                {
+                    "month": 11,
+                    "E_d": 13.11,
+                    "E_m": 393.38,
+                    "H(i)_d": 3.19,
+                    "H(i)_m": 95.76,
+                    "SD_m": 63.89
+                },
+                {
+                    "month": 12,
+                    "E_d": 10.68,
+                    "E_m": 331.2,
+                    "H(i)_d": 2.54,
+                    "H(i)_m": 78.59,
+                    "SD_m": 69.16
+                }
+            ]
+        },
+        "totals": {
+            "fixed": {
+                "E_d": 18.36,
+                "E_m": 558.38,
+                "E_y": 6700.57,
+                "H(i)_d": 4.67,
+                "H(i)_m": 142.07,
+                "H(i)_y": 1704.81,
+                "SD_m": 23.09,
+                "SD_y": 277.02,
+                "l_aoi": -2.71,
+                "l_spec": "0.76",
+                "l_tg": -6.75,
+                "l_total": -21.39
+            }
+        }
+    },
+    "meta": {
+        "inputs": {
+            "location": {
+                "description": "Selected location",
+                "variables": {
+                    "latitude": {
+                        "description": "Latitude",
+                        "units": "decimal degree"
+                    },
+                    "longitude": {
+                        "description": "Longitude",
+                        "units": "decimal degree"
+                    },
+                    "elevation": {
+                        "description": "Elevation",
+                        "units": "m"
+                    }
+                }
+            },
+            "meteo_data": {
+                "description": "Sources of meteorological data",
+                "variables": {
+                    "radiation_db": {
+                        "description": "Solar radiation database"
+                    },
+                    "meteo_db": {
+                        "description": "Database used for meteorological variables other than solar radiation"
+                    },
+                    "year_min": {
+                        "description": "First year of the calculations"
+                    },
+                    "year_max": {
+                        "description": "Last year of the calculations"
+                    },
+                    "use_horizon": {
+                        "description": "Include horizon shadows"
+                    },
+                    "horizon_db": {
+                        "description": "Source of horizon data"
+                    }
+                }
+            },
+            "mounting_system": {
+                "description": "Mounting system",
+                "choices": "fixed, vertical_axis, inclined_axis, two_axis",
+                "fields": {
+                    "slope": {
+                        "description": "Inclination angle from the horizontal plane",
+                        "units": "degree"
+                    },
+                    "azimuth": {
+                        "description": "Orientation (azimuth) angle of the (fixed) PV system (0 = S, 90 = W, -90 = E)",
+                        "units": "degree"
+                    }
+                }
+            },
+            "pv_module": {
+                "description": "PV module parameters",
+                "variables": {
+                    "technology": {
+                        "description": "PV technology"
+                    },
+                    "peak_power": {
+                        "description": "Nominal (peak) power of the PV module",
+                        "units": "kW"
+                    },
+                    "system_loss": {
+                        "description": "Sum of system losses",
+                        "units": "%"
+                    }
+                }
+            },
+            "economic_data": {
+                "description": "Economic inputs",
+                "variables": {
+                    "system_cost": {
+                        "description": "Total cost of the PV system",
+                        "units": "user-defined currency"
+                    },
+                    "interest": {
+                        "description": "Annual interest",
+                        "units": "%/y"
+                    },
+                    "lifetime": {
+                        "description": "Expected lifetime of the PV system",
+                        "units": "y"
+                    }
+                }
+            }
+        },
+        "outputs": {
+            "monthly": {
+                "type": "time series",
+                "timestamp": "monthly averages",
+                "variables": {
+                    "E_d": {
+                        "description": "Average daily energy production from the given system",
+                        "units": "kWh/d"
+                    },
+                    "E_m": {
+                        "description": "Average monthly energy production from the given system",
+                        "units": "kWh/mo"
+                    },
+                    "H(i)_d": {
+                        "description": "Average daily sum of global irradiation per square meter received by the modules of the given system",
+                        "units": "kWh/m2/d"
+                    },
+                    "H(i)_m": {
+                        "description": "Average monthly sum of global irradiation per square meter received by the modules of the given system",
+                        "units": "kWh/m2/mo"
+                    },
+                    "SD_m": {
+                        "description": "Standard deviation of the monthly energy production due to year-to-year variation",
+                        "units": "kWh"
+                    }
+                }
+            },
+            "totals": {
+                "type": "time series totals",
+                "variables": {
+                    "E_d": {
+                        "description": "Average daily energy production from the given system",
+                        "units": "kWh/d"
+                    },
+                    "E_m": {
+                        "description": "Average monthly energy production from the given system",
+                        "units": "kWh/mo"
+                    },
+                    "E_y": {
+                        "description": "Average annual energy production from the given system",
+                        "units": "kWh/y"
+                    },
+                    "H(i)_d": {
+                        "description": "Average daily sum of global irradiation per square meter received by the modules of the given system",
+                        "units": "kWh/m2/d"
+                    },
+                    "H(i)_m": {
+                        "description": "Average monthly sum of global irradiation per square meter received by the modules of the given system",
+                        "units": "kWh/m2/mo"
+                    },
+                    "H(i)_y": {
+                        "description": "Average annual sum of global irradiation per square meter received by the modules of the given system",
+                        "units": "kWh/m2/y"
+                    },
+                    "SD_m": {
+                        "description": "Standard deviation of the monthly energy production due to year-to-year variation",
+                        "units": "kWh"
+                    },
+                    "SD_y": {
+                        "description": "Standard deviation of the annual energy production due to year-to-year variation",
+                        "units": "kWh"
+                    },
+                    "l_aoi": {
+                        "description": "Angle of incidence loss",
+                        "units": "%"
+                    },
+                    "l_spec": {
+                        "description": "Spectral loss",
+                        "units": "%"
+                    },
+                    "l_tg": {
+                        "description": "Temperature and irradiance loss",
+                        "units": "%"
+                    },
+                    "l_total": {
+                        "description": "Total loss",
+                        "units": "%"
+                    }
+                }
+            }
+        }
+    }
+}
