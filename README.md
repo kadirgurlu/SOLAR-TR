@@ -23,7 +23,7 @@ Türkiye'nin yedi coğrafi bölgesinden seçilen Tekirdağ, İzmir, Antalya, Kon
 Streamlit arayüzü genel bakış, şehir analizi, panel eğimi, hane tüketim senaryoları, kaynak karşılaştırması ve metodoloji bölümlerini içerir. Aylık 150, 250 ve 400 kWh varsayımsal tüketim profilleri ve özel tüketim girişi karşılaştırılır.
 
 ## Kurulum ve çalıştırma
-Proje dosyalarının aktarımı tamamlandıktan sonra:
+Depoyu klonladıktan sonra:
 
 ```bash
 git clone https://github.com/KadirGurlu/SOLAR-TR.git
@@ -35,7 +35,7 @@ python -m pip install -r requirements.txt
 python -m streamlit run outputs/dashboard/solar_tr_app.py
 ```
 
-## Proje yapısı (hedef)
+## Proje yapısı
 ```text
 SOLAR-TR/
 ├── data/           # Ham ve işlenmiş araştırma verileri
@@ -57,4 +57,4 @@ SOLAR-TR/
 Sonuçlar model tahminidir; il geneli ortalaması veya saha ölçümü değildir. Yıllık ve aylık enerji dengeleri gerçek öz tüketim, şebeke alış/satışı, fatura tasarrufu veya yatırım getirisi garantisi olarak yorumlanamaz. Veri kaynaklarının dönemleri ve model varsayımları farklı olabilir. Maliyet, batarya ve saatlik tüketim kapsam dışındadır.
 
 ## Durum
-Proje dokümantasyonu yayınlanmıştır; yerel proje dosyalarının aktarımı devam etmektedir.
+Araştırma kodları, 8 Jupyter notebook, veri setleri, 22 bilimsel grafik, sonuç tabloları ve Streamlit uygulaması bu depoda yayımlanmıştır. Uygulamayı yukarıdaki komutla yerel olarak çalıştırabilirsiniz. Henüz herkese açık bir canlı uygulama adresi bulunmamaktadır. Bitirme raporu ve eğitim belgeleri bu depoya dahil edilmemiştir.
